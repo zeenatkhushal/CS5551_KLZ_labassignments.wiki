@@ -1,5 +1,4 @@
 # CS5551 - Lab Assignment # 6 - Due Date: 04/11/2018
-## 
 ## @Authors: Tariq, Zeenat && Shah, Sayed Khushal
 URL: [Source Code](https://github.com/zeenatkhushal/CS5551_KLZ_labassignments/tree/master/Lab%206/Source)
 ### Objectives <br />
